@@ -1,1 +1,271 @@
 /* code here */
+/* 1. Header Start */
+.header {
+  display: flex;
+  justify-content: space-around;
+  background-color: #000000;
+  color: white;
+  height: 84px;
+  width: 1fr;
+  font-family: inter;
+  align-items: center;
+}
+/* Text Tech. */
+.frame {
+  width: 160px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 20px;
+}
+/* Text About Service Out Work Team */
+.menu {
+  display: flex;
+  column-gap: 12px;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+}
+/* Text Contact Us */
+.button-header {
+  background-color: #421abc;
+  border-color: #421abc;
+  border-radius: 24px;
+  padding: 8px;
+  text-align: center;
+  width: 160px;
+  gap: 4px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+}
+.button-header:hover {
+  background-color: lightblue;
+  color: black;
+}
+/* 1. Header End */
+
+/* 2.Hero Section Start */
+.hero-section {
+  display: flex;
+  justify-content: space-around;
+  width: 1fr;
+  height: 750px;
+  background-image: linear-gradient(#000000, #210a5e);
+  align-items: center;
+}
+.hero-text {
+  width: 687px;
+  align-items: center;
+  font-family: inter;
+  margin-top: -150px;
+  margin-left: 150px;
+}
+/* Text Build with the */
+h1 {
+  color: white;
+  font-weight: 700;
+  font-size: 70px;
+}
+/* Text Future. */
+span {
+  font-style: italic;
+}
+/* Text From building sleek websites and mobile apps to integrating AI solutions, we help brands turn ideas into powerful digital experiences that connect, engage, and scale */
+h4 {
+  color: #717680;
+  font-size: 20px;
+  margin-top: -40px;
+}
+/* Text Let's Talk */
+.hero-button {
+  display: grid;
+  background-color: #421abc;
+  border-radius: 24px;
+  width: 300px;
+  padding: 8px;
+  color: white;
+  font-size: large;
+  cursor: pointer;
+  border-color: #421abc;
+}
+.hero-button:hover {
+  background-color: lightblue;
+  color: black;
+}
+.hero-picture {
+  margin-right: 200px;
+  height: 100%;
+}
+/* 2.Hero Section End */
+
+/* 3.Who We Are Section Start */
+.who-we-are-section {
+  display: flex;
+  flex-direction: column;
+  width: 1fr;
+  background-color: #000000;
+  height: 332px;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 140px 80px 140px;
+  text-align: center;
+}
+/* Text Who We Are */
+.title1 {
+  color: white;
+  font-size: 50px;
+  font-family: inter;
+  margin-bottom: 20px;
+}
+/* Text building real-world digital products. craft modern solutions for modern problems */
+.title2 {
+  color: white;
+  font-size: 40px;
+  font-family: inter;
+}
+/* Text We're a group of tech students trained in From coding to design, we */
+span1 {
+  color: #717680;
+}
+/* 3.Who We Are Section End */
+
+/* 4.What We Do Section Start*/
+.what-we-do-section {
+  display: flex;
+  flex-direction: column;
+  height: 755px;
+  background-color: #000000;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 140px 80px 140px;
+  font-family: inter;
+}
+/* Text What We Do */
+.title3 {
+  height: 56px;
+  color: white;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+/* Text We offer simple tech solutions to help your ideas grow. */
+.title4 {
+  height: 32px;
+  font-size: 30px;
+  color: #717680;
+}
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: auto;
+  justify-content: center;
+  text-align: center;
+  gap: 50px;
+}
+.services-card {
+  border: 0.1px solid #181d27;
+  padding: 40px;
+  border-radius: 24px;
+}
+/* Text Title card */
+.title5 {
+  font-size: 25px;
+  line-height: 34px;
+}
+/* Text description card */
+.title6 {
+  font-size: 20px;
+  color: #717680;
+  line-height: 34px;
+}
+/* 4.What We Do Section End*/
+
+/* 5.Our Work Section Start */
+.our-work-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 755px;
+  background-color: #000000;
+  padding: 80px 140px 80px 140px;
+  font-family: inter;
+}
+/* Text Our Work */
+.title7 {
+  font-size: 50px;
+  height: 56px;
+  color: white;
+  margin-bottom: 20px;
+}
+/* Text See what we’ve built with passion and purpose */
+.title8 {
+  font-size: 20px;
+  height: 32px;
+  color: #717680;
+  margin-bottom: 60px;
+}
+.portfolio {
+  display: flex;
+  column-gap: 100px;
+}
+.portfolio-card {
+}
+/* Text Portofolio */
+.subtitle {
+  color: white;
+  padding-top: 10px;
+  font-size: 16px;
+}
+/* 5.Our Work Section End */
+
+/* 6.Meet the Team Section Start */
+.meet-the-team-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 755px;
+  background-color: #000000;
+  padding: 80px 140px 80px 140px;
+  font-family: inter;
+}
+/* Text Meet the Team */
+.title9 {
+  font-size: 50px;
+  height: 56px;
+  color: white;
+  margin-bottom: 20px;
+}
+/* Text A group of future-ready tech makers. */
+.title10 {
+  font-size: 20px;
+  height: 32px;
+  color: #717680;
+  margin-bottom: 60px;
+}
+.team-members {
+  display: flex;
+  text-align: center;
+  column-gap: 100px;
+}
+/* Text Team Name */
+.title11 {
+  font-size: 16px;
+  height: 56px;
+  color: white;
+  margin-top: 20px;
+}
+/* Text Name Responsibility */
+.title12 {
+  font-size: 20px;
+  height: 32px;
+  color: #717680;
+  margin-top: -10px;
+}
+/* 6.Meet the Team Section Start */
+
+/* 7.Let's Collaborate Section Start */
+
+/* 7.Let's Collaborate Section End */
