@@ -1,271 +1,743 @@
 /* code here */
 /* 1. Header Start */
-.header {
-  display: flex;
-  justify-content: space-around;
-  background-color: #000000;
-  color: white;
-  height: 84px;
-  width: 1fr;
-  font-family: inter;
-  align-items: center;
+@media (min-width: 395px) {
+  .header {
+    display: flex;
+    justify-content: space-around;
+    background-color: #000000;
+    color: white;
+    height: 84px;
+    width: 1fr;
+    font-family: inter;
+    align-items: center;
+  }
+  /* Text Tech. */
+  .frame {
+    width: 160px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 20px;
+    margin-left: 100px;
+  }
+  /* Text About Service Out Work Team */
+  .menu {
+    display: flex;
+    column-gap: 12px;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 200px;
+  }
+  /* Text Contact Us */
+  .button-header {
+    background-color: #421abc;
+    border-color: #421abc;
+    border-radius: 24px;
+    padding: 8px;
+    text-align: center;
+    width: 160px;
+    gap: 4px;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+    margin-left: 250px;
+  }
+  .button-header:hover {
+    background-color: lightblue;
+    color: black;
+  }
+  .icon {
+    visibility: hidden;
+  }
 }
-/* Text Tech. */
-.frame {
-  width: 160px;
-  text-align: center;
-  cursor: pointer;
-  font-size: 20px;
-}
-/* Text About Service Out Work Team */
-.menu {
-  display: flex;
-  column-gap: 12px;
-  align-items: center;
-  cursor: pointer;
-  font-size: 16px;
-}
-/* Text Contact Us */
-.button-header {
-  background-color: #421abc;
-  border-color: #421abc;
-  border-radius: 24px;
-  padding: 8px;
-  text-align: center;
-  width: 160px;
-  gap: 4px;
-  cursor: pointer;
-  color: white;
-  font-size: 16px;
-}
-.button-header:hover {
-  background-color: lightblue;
-  color: black;
+@media (max-width: 394px) {
+  .header {
+    display: flex;
+    justify-content: space-around;
+    background-color: #000000;
+    color: white;
+    height: 84px;
+    width: 1fr;
+    font-family: inter;
+    align-items: center;
+  }
+  /* Text Tech. */
+  .frame {
+    width: 65px;
+    text-align: center;
+    font-size: 20px;
+    padding-left: 20px;
+    cursor: pointer;
+  }
+  /* Text About Service Out Work Team */
+  .menu {
+    visibility: hidden;
+  }
+  /* Text Contact Us */
+  .button-header {
+    visibility: hidden;
+  }
+  .icon {
+    padding-right: 20px;
+    cursor: pointer;
+    width: 18px;
+    height: 12px;
+  }
 }
 /* 1. Header End */
 
 /* 2.Hero Section Start */
-.hero-section {
-  display: flex;
-  justify-content: space-around;
-  width: 1fr;
-  height: 750px;
-  background-image: linear-gradient(#000000, #210a5e);
-  align-items: center;
+@media (min-width: 395px) {
+  .hero-section {
+    display: flex;
+    justify-content: space-around;
+    width: 1fr;
+    height: 750px;
+    background-image: linear-gradient(#000000, #210a5e);
+    align-items: center;
+  }
+  .hero-text {
+    width: 687px;
+    align-items: center;
+    font-family: inter;
+    margin-top: -150px;
+    margin-left: 150px;
+  }
+  /* Text Build with the */
+  h1 {
+    color: white;
+    font-weight: 700;
+    font-size: 70px;
+  }
+  /* Text Future. */
+  span {
+    font-style: italic;
+  }
+  /* Text From building sleek websites and mobile apps to integrating AI solutions, we help brands turn ideas into powerful digital experiences that connect, engage, and scale */
+  h4 {
+    color: #717680;
+    font-size: 20px;
+    margin-top: -40px;
+  }
+  /* Text Let's Talk */
+  .hero-button {
+    display: grid;
+    background-color: #421abc;
+    border-radius: 24px;
+    width: 300px;
+    padding: 8px;
+    color: white;
+    font-size: large;
+    cursor: pointer;
+    border-color: #421abc;
+    transition: background-color 0.2s ease;
+  }
+  .hero-button:hover {
+    background-color: lightblue;
+    color: black;
+  }
+  .hero-picture {
+    margin-right: 200px;
+    height: 100%;
+  }
 }
-.hero-text {
-  width: 687px;
-  align-items: center;
-  font-family: inter;
-  margin-top: -150px;
-  margin-left: 150px;
-}
-/* Text Build with the */
-h1 {
-  color: white;
-  font-weight: 700;
-  font-size: 70px;
-}
-/* Text Future. */
-span {
-  font-style: italic;
-}
-/* Text From building sleek websites and mobile apps to integrating AI solutions, we help brands turn ideas into powerful digital experiences that connect, engage, and scale */
-h4 {
-  color: #717680;
-  font-size: 20px;
-  margin-top: -40px;
-}
-/* Text Let's Talk */
-.hero-button {
-  display: grid;
-  background-color: #421abc;
-  border-radius: 24px;
-  width: 300px;
-  padding: 8px;
-  color: white;
-  font-size: large;
-  cursor: pointer;
-  border-color: #421abc;
-}
-.hero-button:hover {
-  background-color: lightblue;
-  color: black;
-}
-.hero-picture {
-  margin-right: 200px;
-  height: 100%;
+@media (max-width: 394px) {
+  .hero-section {
+    display: flex;
+    flex-direction: column;
+    width: 1fr;
+    height: 700px;
+    background-image: linear-gradient(#000000, #210a5e);
+    align-items: center;
+  }
+  .hero-text {
+    width: 354px;
+    height: 232px;
+    align-items: center;
+    font-family: inter;
+  }
+  /* Text Build with the */
+  h1 {
+    color: white;
+    font-weight: 700;
+    font-size: 40px;
+    padding-left: 10px;
+  }
+  /* Text Future. */
+  span {
+    font-style: italic;
+  }
+  /* Text From building sleek websites and mobile apps to integrating AI solutions, we help brands turn ideas into powerful digital experiences that connect, engage, and scale */
+  h4 {
+    color: #717680;
+    font-size: 14px;
+    margin-top: -30px;
+    padding-left: 10px;
+    line-height: 30px;
+  }
+  /* Text Let's Talk */
+  .hero-button {
+    display: grid;
+    background-color: #421abc;
+    border-radius: 24px;
+    width: 354px;
+    padding: 8px;
+    color: white;
+    font-size: large;
+    cursor: pointer;
+    border-color: #421abc;
+    transition: background-color 0.2s ease;
+  }
+  .hero-button:hover {
+    background-color: lightblue;
+    color: black;
+  }
+  .hero-picture {
+    margin-right: 200px;
+    height: 391.91px;
+    width: 306.47px;
+    margin-left: 100px;
+    margin-top: 80px;
+  }
 }
 /* 2.Hero Section End */
 
 /* 3.Who We Are Section Start */
-.who-we-are-section {
-  display: flex;
-  flex-direction: column;
-  width: 1fr;
-  background-color: #000000;
-  height: 332px;
-  justify-content: center;
-  align-items: center;
-  padding: 80px 140px 80px 140px;
-  text-align: center;
+@media (min-width: 395px) {
+  .who-we-are-section {
+    display: flex;
+    flex-direction: column;
+    width: 1fr;
+    background-color: #000000;
+    height: 332px;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 140px 80px 140px;
+    text-align: center;
+  }
+  /* Text Who We Are */
+  .title1 {
+    color: white;
+    font-size: 50px;
+    font-family: inter;
+    margin-bottom: 20px;
+  }
+  /* Text building real-world digital products. craft modern solutions for modern problems */
+  .title2 {
+    color: white;
+    font-size: 40px;
+    font-family: inter;
+  }
+  /* Text We're a group of tech students trained in From coding to design, we */
+  .text-gray {
+    color: #717680;
+  }
 }
-/* Text Who We Are */
-.title1 {
-  color: white;
-  font-size: 50px;
-  font-family: inter;
-  margin-bottom: 20px;
-}
-/* Text building real-world digital products. craft modern solutions for modern problems */
-.title2 {
-  color: white;
-  font-size: 40px;
-  font-family: inter;
-}
-/* Text We're a group of tech students trained in From coding to design, we */
-span1 {
-  color: #717680;
+@media (max-width: 394px) {
+  .who-we-are-section {
+    width: 1fr;
+    background-color: #000000;
+    height: 246px;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px 40px 20px;
+    text-align: center;
+  }
+  /* Text Who We Are */
+  .title1 {
+    color: white;
+    font-size: 40px;
+    font-family: inter;
+    margin-bottom: 20px;
+  }
+  /* Text building real-world digital products. craft modern solutions for modern problems */
+  .title2 {
+    color: white;
+    font-size: 15px;
+    font-family: inter;
+    width: 340px;
+    line-height: 30px;
+  }
+  /* Text We're a group of tech students trained in From coding to design, we */
+  .text-gray {
+    color: #717680;
+  }
 }
 /* 3.Who We Are Section End */
 
 /* 4.What We Do Section Start*/
-.what-we-do-section {
-  display: flex;
-  flex-direction: column;
-  height: 755px;
-  background-color: #000000;
-  color: white;
-  justify-content: center;
-  align-items: center;
-  padding: 80px 140px 80px 140px;
-  font-family: inter;
+@media (min-width: 395px) {
+  .what-we-do-section {
+    display: flex;
+    flex-direction: column;
+    height: 755px;
+    background-color: #000000;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 140px 80px 140px;
+    font-family: inter;
+  }
+  /* Text What We Do */
+  .title3 {
+    height: 56px;
+    color: white;
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+  /* Text We offer simple tech solutions to help your ideas grow. */
+  .title4 {
+    height: 32px;
+    font-size: 30px;
+    color: #717680;
+    margin-bottom: 60px;
+  }
+  .services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: auto;
+    justify-content: center;
+    text-align: center;
+    gap: 50px;
+  }
+  .services-card {
+    border: 0.1px solid #181d27;
+    padding: 40px;
+    border-radius: 24px;
+    cursor: pointer;
+  }
+  /* Text Title card */
+  .title5 {
+    font-size: 25px;
+    line-height: 34px;
+  }
+  /* Text description card */
+  .title6 {
+    font-size: 20px;
+    color: #717680;
+    line-height: 34px;
+  }
 }
-/* Text What We Do */
-.title3 {
-  height: 56px;
-  color: white;
-  font-size: 50px;
-  margin-bottom: 20px;
-}
-/* Text We offer simple tech solutions to help your ideas grow. */
-.title4 {
-  height: 32px;
-  font-size: 30px;
-  color: #717680;
-}
-.services {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-  margin: auto;
-  justify-content: center;
-  text-align: center;
-  gap: 50px;
-}
-.services-card {
-  border: 0.1px solid #181d27;
-  padding: 40px;
-  border-radius: 24px;
-}
-/* Text Title card */
-.title5 {
-  font-size: 25px;
-  line-height: 34px;
-}
-/* Text description card */
-.title6 {
-  font-size: 20px;
-  color: #717680;
-  line-height: 34px;
+@media (max-width: 394px) {
+  .what-we-do-section {
+    height: 1046px;
+    background-color: #000000;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 16px 40px 16px;
+    font-family: inter;
+    gap: 24px;
+  }
+  /* Text What We Do */
+  .title3 {
+    height: 56px;
+    color: white;
+    font-size: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  /* Text We offer simple tech solutions to help your ideas grow. */
+  .title4 {
+    height: 32px;
+    font-size: 15px;
+    color: #717680;
+    margin-bottom: 60px;
+    text-align: center;
+  }
+  .services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: auto;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+  }
+  .services-card {
+    border: 0.1px solid #181d27;
+    padding: 10px;
+    border-radius: 24px;
+    cursor: pointer;
+  }
+  img {
+    width: 48px;
+    height: 48px;
+  }
+  /* Text Title card */
+  .title5 {
+    font-size: 18px;
+    line-height: 25px;
+  }
+  /* Text description card */
+  .title6 {
+    font-size: 13px;
+    color: #717680;
+    line-height: 25px;
+  }
 }
 /* 4.What We Do Section End*/
 
 /* 5.Our Work Section Start */
-.our-work-section {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: 755px;
-  background-color: #000000;
-  padding: 80px 140px 80px 140px;
-  font-family: inter;
+@media (min-width: 395px) {
+  .our-work-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 755px;
+    background-color: #000000;
+    padding: 80px 140px 80px 140px;
+    font-family: inter;
+    width: 1fr;
+  }
+  /* Text Our Work */
+  .title7 {
+    font-size: 50px;
+    height: 56px;
+    color: white;
+    margin-bottom: 20px;
+  }
+  /* Text See what we’ve built with passion and purpose */
+  .title8 {
+    font-size: 20px;
+    height: 32px;
+    color: #717680;
+    margin-bottom: 60px;
+  }
+  .portfolio {
+    display: flex;
+    column-gap: 100px;
+  }
+  .portfolio-card {
+    cursor: pointer;
+  }
+  .img-portfolio {
+    width: 373px;
+    height: 373px;
+    border-radius: 15px;
+  }
+  /* Text Portofolio */
+  .subtitle {
+    color: white;
+    padding-top: 10px;
+    font-size: 16px;
+  }
 }
-/* Text Our Work */
-.title7 {
-  font-size: 50px;
-  height: 56px;
-  color: white;
-  margin-bottom: 20px;
-}
-/* Text See what we’ve built with passion and purpose */
-.title8 {
-  font-size: 20px;
-  height: 32px;
-  color: #717680;
-  margin-bottom: 60px;
-}
-.portfolio {
-  display: flex;
-  column-gap: 100px;
-}
-.portfolio-card {
-}
-/* Text Portofolio */
-.subtitle {
-  color: white;
-  padding-top: 10px;
-  font-size: 16px;
+@media (max-width: 394px) {
+  .our-work-section {
+    height: 1432px;
+    background-color: #000000;
+    padding: 40px 20px 40px 20px;
+    font-family: inter;
+    width: 1fr;
+  }
+  /* Text Our Work */
+  .title7 {
+    font-size: 40px;
+    height: 38px;
+    color: white;
+    text-align: center;
+  }
+  /* Text See what we’ve built with passion and purpose */
+  .title8 {
+    font-size: 15px;
+    height: 30px;
+    color: #717680;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .portfolio-card {
+    cursor: pointer;
+    margin-left: -50px;
+  }
+  .img-portfolio {
+    width: 360px;
+    height: 360px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+  }
+  /* Text Portofolio */
+  .subtitle {
+    color: white;
+    padding-top: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
 }
 /* 5.Our Work Section End */
 
 /* 6.Meet the Team Section Start */
-.meet-the-team-section {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: 755px;
-  background-color: #000000;
-  padding: 80px 140px 80px 140px;
-  font-family: inter;
+@media (min-width: 395px) {
+  .meet-the-team-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 636px;
+    background-color: #000000;
+    padding: 80px 140px 80px 140px;
+    font-family: inter;
+  }
+  /* Text Meet the Team */
+  .title9 {
+    font-size: 50px;
+    height: 56px;
+    color: white;
+    margin-bottom: 20px;
+  }
+  /* Text A group of future-ready tech makers. */
+  .title10 {
+    font-size: 20px;
+    height: 32px;
+    color: #717680;
+    margin-bottom: 60px;
+  }
+  .team-members {
+    display: flex;
+    text-align: center;
+    column-gap: 100px;
+  }
+  .team-card {
+    cursor: pointer;
+  }
+  /* Text Team Name */
+  .title11 {
+    font-size: 16px;
+    height: 56px;
+    color: white;
+    margin-top: 20px;
+  }
+  /* Text Name Responsibility */
+  .title12 {
+    font-size: 20px;
+    height: 32px;
+    color: #717680;
+    margin-top: -10px;
+  }
 }
-/* Text Meet the Team */
-.title9 {
-  font-size: 50px;
-  height: 56px;
-  color: white;
-  margin-bottom: 20px;
-}
-/* Text A group of future-ready tech makers. */
-.title10 {
-  font-size: 20px;
-  height: 32px;
-  color: #717680;
-  margin-bottom: 60px;
-}
-.team-members {
-  display: flex;
-  text-align: center;
-  column-gap: 100px;
-}
-/* Text Team Name */
-.title11 {
-  font-size: 16px;
-  height: 56px;
-  color: white;
-  margin-top: 20px;
-}
-/* Text Name Responsibility */
-.title12 {
-  font-size: 20px;
-  height: 32px;
-  color: #717680;
-  margin-top: -10px;
+@media (max-width: 394px) {
+  .meet-the-team-section {
+    align-items: center;
+    height: 680px;
+    background-color: #000000;
+    padding: 40px 20px 40px 20px;
+    font-family: inter;
+    width: 1fr;
+    gap: 32px;
+  }
+  /* Text Meet the Team */
+  .title9 {
+    font-size: 40px;
+    height: 38px;
+    width: 353px;
+    color: white;
+    text-align: center;
+  }
+  /* Text A group of future-ready tech makers. */
+  .title10 {
+    font-size: 15px;
+    height: 30px;
+    width: 353px;
+    color: #717680;
+    text-align: center;
+  }
+  .team-members {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    text-align: center;
+  }
+  .team-card {
+    cursor: pointer;
+  }
+  .img-member {
+    width: 160px;
+    height: 160px;
+  }
+  /* Text Team Name */
+  .title11 {
+    font-size: 18px;
+    height: 30px;
+    color: white;
+  }
+  /* Text Name Responsibility */
+  .title12 {
+    font-size: 14px;
+    height: 28px;
+    color: #717680;
+  }
 }
 /* 6.Meet the Team Section Start */
 
 /* 7.Let's Collaborate Section Start */
-
+@media (min-width: 395px) {
+  .lets-collaborate-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 828px;
+    background-color: #000000;
+    padding: 80px 140px 120px 140px;
+    font-family: inter;
+  }
+  /* Text Let’s Collaborate */
+  .title13 {
+    font-size: 50px;
+    height: 56px;
+    color: white;
+    margin-bottom: 20px;
+  }
+  /* Text Need a tech team? We're ready to help */
+  .title14 {
+    font-size: 20px;
+    height: 32px;
+    color: #717680;
+    margin-bottom: 60px;
+  }
+  /* Text name, email, massage */
+  label {
+    font-size: 15px;
+    color: white;
+    font-family: inter;
+  }
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 800px;
+    padding: 16px;
+    margin: 8px 0 16px;
+    border: 1px solid #181d27;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: transparent; /* Input transparan */
+    color: white;
+    font-family: inter;
+  }
+  textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  /* Style untuk placeholder agar terlihat */
+  input::placeholder,
+  textarea::placeholder {
+    color: #888;
+  }
+  button {
+    background-color: #421abc;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+  }
+  button:hover {
+    background-color: lightblue;
+    color: black;
+  }
+}
+@media (max-width: 394px) {
+  .lets-collaborate-section {
+    align-items: center;
+    height: 620px;
+    background-color: #000000;
+    padding: 40px 20px 40px 20px;
+    font-family: inter;
+    gap: 24px;
+    width: 1 fr;
+  }
+  /* Text Let’s Collaborate */
+  .title13 {
+    font-size: 40px;
+    height: 38px;
+    color: white;
+    width: 353px;
+    text-align: center;
+  }
+  /* Text Need a tech team? We're ready to help */
+  .title14 {
+    font-size: 15px;
+    height: 30px;
+    color: #717680;
+    margin-bottom: 60px;
+    width: 353px;
+    text-align: center;
+  }
+  /* Text name, email, massage */
+  label {
+    font-size: 15px;
+    color: white;
+    font-family: inter;
+    height: 28px;
+  }
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 335px;
+    padding: 16px;
+    margin: 8px 0 16px;
+    border: 1px solid #181d27;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: transparent; /* Input transparan */
+    color: white;
+    font-family: inter;
+  }
+  textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  /* Style untuk placeholder agar terlihat */
+  input::placeholder,
+  textarea::placeholder {
+    color: #888;
+  }
+  button {
+    background-color: #421abc;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 24px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    transition: background-color 0.2s ease;
+  }
+  button:hover {
+    background-color: lightblue;
+    color: black;
+  }
+}
 /* 7.Let's Collaborate Section End */
+
+/* 8.Footer Start */
+@media (min-width: 395px) {
+  footer {
+    font-size: 15px;
+    height: 32px;
+    color: #717680;
+    background-color: #000000;
+    text-align: center;
+    padding: 24px 8px 24px 8px;
+    font-family: inter;
+  }
+}
+@media (max-width: 394px) {
+  footer {
+    font-size: 12px;
+    height: 24px;
+    color: #717680;
+    background-color: #000000;
+    text-align: center;
+    padding: 24px 8px 24px 8px;
+    font-family: inter;
+  }
+}
+/* 8.Footer End */
