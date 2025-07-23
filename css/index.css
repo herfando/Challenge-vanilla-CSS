@@ -49,7 +49,6 @@
     display: none; /* disembunyikan di desktop */
     visibility: hidden;
   }
-
   .mobile-menu {
     display: none !important; /* pastikan tidak muncul di desktop */
   }
@@ -83,12 +82,6 @@
     visibility: hidden;
   }
   /* === Add CSS Hamburger Menu Mobile === */
-  .hamburger {
-    padding-right: 20px;
-    cursor: pointer;
-    width: 9px;
-    height: 6px;
-  }
   .menu-toggle {
     display: none;
   }
@@ -116,6 +109,18 @@
   }
   .hamburger span:nth-child(3) {
     top: 16px;
+  }
+  /* When menu-toggle is checked */
+  .menu-toggle:checked + .hamburger span:nth-child(1) {
+    transform: rotate(45deg);
+    top: 8px;
+  }
+  .menu-toggle:checked + .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-toggle:checked + .hamburger span:nth-child(3) {
+    transform: rotate(-45deg);
+    top: 8px;
   }
   .mobile-menu {
     display: none;
