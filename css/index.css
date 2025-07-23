@@ -49,6 +49,9 @@
     display: none; /* disembunyikan di desktop */
     visibility: hidden;
   }
+  .menu-toggle {
+    display: none;
+  }
   .mobile-menu {
     display: none !important; /* pastikan tidak muncul di desktop */
   }
