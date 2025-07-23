@@ -28,6 +28,13 @@
       <button class="button-header">Contact Us</button>
       <img class="icon" src="./assets/images/Icon-display-phone.png" alt="icon navigasi">
     </header>
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#">About</a>
+      <a href="#">Service</a>
+      <a href="#">Our Work</a>
+      <a href="#">Team</a>
+      <button class="mobile-button">Contact Us</button>
+    </nav>
     <!-- 1. Header End -->
 
     <!-- 2.Hero Section Start-->
@@ -168,5 +175,14 @@
     <!-- 8.Footer Start-->
     <footer class="footer">© 2025 Web Programming Hack. All rights reserved.</footer>
     <!-- 8.Footer End-->
+
+    <script>
+    const icon = document.querySelector('.icon');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    icon.addEventListener('click', () => {
+      mobileMenu.classList.toggle('show');
+    });
+  </script>
   </body>
 </html>

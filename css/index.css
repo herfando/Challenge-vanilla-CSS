@@ -10,6 +10,7 @@
     width: 1fr;
     font-family: inter;
     align-items: center;
+    position: relative;
   }
   /* Text Tech. */
   .frame {
@@ -48,19 +49,24 @@
     color: black;
   }
   .icon {
-    visibility: hidden;
+    display: none; /* disembunyikan di desktop */
+  }
+
+  .mobile-menu {
+    display: none !important; /* pastikan tidak muncul di desktop */
   }
 }
 @media (max-width: 394px) {
   .header {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     background-color: #000000;
     color: white;
     height: 84px;
     width: 1fr;
     font-family: inter;
     align-items: center;
+    position: relative;
   }
   /* Text Tech. */
   .frame {
@@ -84,7 +90,64 @@
     width: 18px;
     height: 12px;
   }
+  .icon div {
+    background-color: white;
+    height: 3px;
+    margin: 5px 0;
+    transition: 0.4s;
+  }
+  .icon.active div:nth-child(1) {
+    transform: rotate(-45deg) translate(-6px, 6px);
+  }
+  .icon.active div:nth-child(2) {
+    opacity: 0;
+  }
+  .icon.active div:nth-child(3) {
+    transform: rotate(45deg) translate(-6px, -6px);
+  }
+  /* === Add CSS Hamburger Menu Mobile === */
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 84px;
+    background-color: #000000;
+    width: 374px;
+    height: 304px;
+    padding: 20px 0;
+    gap: 40px;
+    z-index: 1000;
+  }
+
+  .mobile-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: inter;
+    padding-left: 20px;
+  }
+
+  .mobile-button {
+    background-color: #421abc;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;
+    width: 200px;
+    margin: auto;
+    cursor: pointer;
+  }
+
+  .mobile-button:hover {
+    background-color: lightblue;
+    color: black;
+  }
+  .mobile-menu.show {
+    display: flex;
+  }
 }
+/* === End Add hamburger === */
 /* 1. Header End */
 
 /* 2.Hero Section Start */
